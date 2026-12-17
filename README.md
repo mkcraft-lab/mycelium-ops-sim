@@ -50,10 +50,11 @@ CUI環境におけるオペレーターの認知負荷を下げるため、ス�
 ## 🚀 How to Run
 ```bash
 # Clone the repository
-git clone [https://github.com/your-username/bizops-simulation.git](https://github.com/your-username/bizops-simulation.git)
+git clone https://github.com/mkcraft-lab/mycelium-ops-sim.git
 
 # Navigate to the directory
-cd bizops-simulation
+cd mycelium-ops-sim
 
 # Run the simulation
-python main.py
+python mycelium_ops_simulation.py
+```
